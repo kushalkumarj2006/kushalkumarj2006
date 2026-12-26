@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195"><rect x=".5" y=".5" width="494" height="194" rx="6" fill="#0D0221" stroke="#FF00E5"/><text x="25" y="36" font-family="system-ui,sans-serif" font-size="18" font-weight="700" fill="#00F5FF">kushalkumarj2006 · Summary</text>
+     <g font-family="system-ui,sans-serif" font-size="14" fill="#E0E0FF">
+       <text x="25" y="72">📅  Contributions</text><text x="240" y="72" text-anchor="end" fill="#00F5FF">483</text>
+       <text x="25" y="96">🗓  Active days</text><text x="240" y="96" text-anchor="end" fill="#00F5FF">44</text>
+       <text x="25" y="120">📦  Repositories</text><text x="240" y="120" text-anchor="end" fill="#00F5FF">75</text>
+       <text x="25" y="144">👥  Followers</text><text x="240" y="144" text-anchor="end" fill="#00F5FF">34</text>
+     </g>
+     <line x1="260" y1="55" x2="260" y2="155" stroke="#FF00E5" stroke-opacity=".3"/>
+     <text x="280" y="72" font-family="system-ui,sans-serif" font-size="12" fill="#B0B0D0">Top Languages</text>
+     <rect x="280" y="90" width="62.56993501037493" height="12" fill="#f1e05a"/><rect x="342.56993501037493" y="90" width="61.03522254319679" height="12" fill="#e34c26"/><rect x="403.6051575535717" y="90" width="35.84001159216856" height="12" fill="#3178c6"/><rect x="439.44516914574024" y="90" width="30.554830854259727" height="12" fill="#3572A5"/>
+     <circle cx="290" cy="125" r="5" fill="#f1e05a"/>
+     <text x="305" y="129" font-family="system-ui,sans-serif" font-size="12" fill="#E0E0FF">JavaScript</text>
+     <text x="470" y="129" text-anchor="end" font-family="system-ui,sans-serif" font-size="12" fill="#B0B0D0">32.9%</text><circle cx="290" cy="143" r="5" fill="#e34c26"/>
+     <text x="305" y="147" font-family="system-ui,sans-serif" font-size="12" fill="#E0E0FF">HTML</text>
+     <text x="470" y="147" text-anchor="end" font-family="system-ui,sans-serif" font-size="12" fill="#B0B0D0">32.1%</text><circle cx="290" cy="161" r="5" fill="#3178c6"/>
+     <text x="305" y="165" font-family="system-ui,sans-serif" font-size="12" fill="#E0E0FF">TypeScript</text>
+     <text x="470" y="165" text-anchor="end" font-family="system-ui,sans-serif" font-size="12" fill="#B0B0D0">18.9%</text><circle cx="290" cy="179" r="5" fill="#3572A5"/>
+     <text x="305" y="183" font-family="system-ui,sans-serif" font-size="12" fill="#E0E0FF">Python</text>
+     <text x="470" y="183" text-anchor="end" font-family="system-ui,sans-serif" font-size="12" fill="#B0B0D0">16.1%</text></svg>
